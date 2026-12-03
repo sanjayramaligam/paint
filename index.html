@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Drawing Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🎨 Creative Drawing Studio</h1>
+            <p>Bring your imagination to life!</p>
+        </header>
+
+        <div class="drawing-app">
+
+            <aside class="toolbar">
+
+                <h3>Drawing Tools</h3>
+
+                <label>Select Tool</label>
+                <select id="tool">
+                    <option value="brush">Freehand</option>
+                    <option value="line">Line</option>
+                    <option value="rectangle">Rectangle</option>
+                    <option value="circle">Circle</option>
+                    <option value="eraser">Eraser</option>
+                </select>
+
+                <label>Choose Color</label>
+                <div class="colors">
+                    <button class="color" data-color="#000000" style="background:#000000"></button>
+                    <button class="color" data-color="#ff4757" style="background:#ff4757"></button>
+                    <button class="color" data-color="#ffa502" style="background:#ffa502"></button>
+                    <button class="color" data-color="#2ed573" style="background:#2ed573"></button>
+                    <button class="color" data-color="#1e90ff" style="background:#1e90ff"></button>
+                    <button class="color" data-color="#a55eea" style="background:#a55eea"></button>
+                    <button class="color" data-color="#ff6bcb" style="background:#ff6bcb"></button>
+                    <button class="color" data-color="#795548" style="background:#795548"></button>
+                </div>
+
+                <label>Custom Color</label>
+                <input type="color" id="colorPicker" value="#000000">
+
+                <label>Line Width: <span id="widthValue">4</span> px</label>
+                <input type="range" id="lineWidth" min="1" max="30" value="4">
+
+                <button id="undo" class="action undo">↶ Undo</button>
+                <button id="clear" class="action clear">Clear Canvas</button>
+                <button id="download" class="action download">⬇ Download</button>
+
+            </aside>
+
+            <main class="canvas-area">
+                <div class="canvas-heading">
+                    <h2>Your Drawing Canvas</h2>
+                    <span>Start creating something amazing!</span>
+                </div>
+
+                <canvas id="canvas" width="900" height="550"></canvas>
+            </main>
+
+        </div>
+
+        <footer>
+            Made with using HTML, CSS and JavaScript
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
